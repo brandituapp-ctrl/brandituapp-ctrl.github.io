@@ -17,7 +17,7 @@
 <meta content="ShareTweet0 Shares" name="twitter:description"/>
 <meta content="TERMS &amp; CONDITIONS - Joe And The Lock" name="twitter:title"/>
 
-<link href="/joe-staging/css/site.css" rel="stylesheet"/>
+<link href="/joe-staging/css/joe.css" rel="stylesheet"/>
 
 <meta content="Joe And The Lock" property="og:site_name"/>
 <meta content="en_us" property="og:locale"/>
@@ -34,204 +34,215 @@
 <link href="/joe-staging/img/favicon-192.png" rel="icon"/>
 <link href="/joe-staging/img/favicon-180.png" rel="apple-touch-icon-precomposed"/>
 <meta content="/joe-staging/img/favicon-270.png" name="msapplication-TileImage"/>
-<style id="jl-page">
+<style>
 body{font-size: 16px;}
 body{color: rgb(103, 103, 103);}
 h1,h2,h4{color: rgb(51, 52, 54);}
 a{color: rgb(51, 52, 54);}
 .nav li ul{border-color: rgb(230, 171, 109);}
-#top-header{background-color: rgb(230, 171, 109);}
-#top-header,#top-header a{font-size: 16px;}
-#top-menu li a,.jl_search_form_container input{font-weight: bold; font-style: normal; text-transform: uppercase; text-decoration: none;}
-.jl_search_form_container input::-webkit-input-placeholder{font-weight: bold; font-style: normal; text-transform: uppercase; text-decoration: none;}
-#main-footer{background-color: rgb(61, 61, 61);}
-#jl-footer-nav{background-color: rgb(61, 61, 61);}
-.bottom-nav,.bottom-nav a,.bottom-nav li.current-menu-item a{color: rgb(255, 255, 255);}
-#jl-footer-nav .bottom-nav li.current-menu-item a{color: rgb(255, 255, 255);}
+#topbar{background-color: rgb(230, 171, 109);}
+#topbar,#topbar a{font-size: 16px;}
+#nav-list li a,.s-search-form-container input{font-weight: bold; font-style: normal; text-transform: uppercase; text-decoration: none;}
+.s-search-form-container input::-webkit-input-placeholder{font-weight: bold; font-style: normal; text-transform: uppercase; text-decoration: none;}
+#ftr{background-color: rgb(61, 61, 61);}
+#s-footer-nav{background-color: rgb(61, 61, 61);}
+.bottom-nav,.bottom-nav a,.bottom-nav li.is-cur a{color: rgb(255, 255, 255);}
+#s-footer-nav .bottom-nav li.is-cur a{color: rgb(255, 255, 255);}
 .bottom-nav a{font-weight: normal; font-style: normal; text-transform: uppercase; text-decoration: none;}
 .bottom-nav,.bottom-nav a{font-size: 19px;}
-#footer-bottom{background-color: rgb(61, 61, 61);}
-#footer-info,#footer-info a{color: rgb(162, 162, 162);}
-#footer-info{font-size: 18px;}
+#ftr-bottom{background-color: rgb(61, 61, 61);}
+#ftr-info,#ftr-info a{color: rgb(162, 162, 162);}
+#ftr-info{font-size: 18px;}
 @media only screen and (min-width: 981px){
-.jl_header_style_centered #top-menu > li > a{padding-bottom: 22px;}
-.jl_header_style_centered #main-header .logo_container{height: 120px;}
-.jl_header_style_centered #logo{max-height: 100%;}
+.s-header-style-centered #nav-list > li > a{padding-bottom: 22px;}
+.s-header-style-centered #hdr .logo-container{height: 120px;}
+.s-header-style-centered #logo{max-height: 100%;}
 }
 @media only screen and (min-width: 1350px){
-.jl_pb_row{padding: 27px 0px;}
-.jl_pb_section{padding: 54px 0px;}
+.b-row{padding: 27px 0px;}
+.b-section{padding: 54px 0px;}
 }
 h1,h2,h4{font-family: "Source Sans Pro", Helvetica, Arial, Lucida, sans-serif;}
 body,input{font-family: "Source Sans Pro", Helvetica, Arial, Lucida, sans-serif;}
 .second-col p{font-weight: 700;}
-header#main-header{background-image: url("/joe-staging/img/locksmith-header-background-1.jpg"); background-size: cover; width: 100%; background-position: center top; position: relative;}
-header#main-header::before{position: absolute; inset: 0px; content: ""; background: linear-gradient(135deg, rgb(51, 52, 55) 0%, rgba(255, 255, 255, 0.79) 53%, rgba(255, 255, 255, 0.9) 99%, rgba(255, 255, 255, 0.9) 100%); z-index: 0;}
+header#hdr{background-image: url("/joe-staging/img/locksmith-header-background-1.jpg"); background-size: cover; width: 100%; background-position: center top; position: relative;}
+header#hdr::before{position: absolute; inset: 0px; content: ""; background: linear-gradient(135deg, rgb(51, 52, 55) 0%, rgba(255, 255, 255, 0.79) 53%, rgba(255, 255, 255, 0.9) 99%, rgba(255, 255, 255, 0.9) 100%); z-index: 0;}
 .header-num{display: none !important;}
 p.symbols-logo{text-align: center; clear: both;}
 .third-col h4{color: rgb(96, 96, 98);}
 ul.sm-icons li a{border: 0px solid rgb(230, 171, 109); background-color: rgb(230, 171, 109);}
 @media only screen and (min-width: 1350px){
-.jl_pb_section{padding: 10px 0px;}
+.b-section{padding: 10px 0px;}
 }
 .heading-line{position: relative; width: 100%; margin: auto;}
-.heading-line .jl_pb_text_inner{width: fit-content; margin: auto; padding: 0px 20px; overflow: hidden; background: rgb(255, 255, 255); z-index: 999;}
+.heading-line .b-text-inner{width: fit-content; margin: auto; padding: 0px 20px; overflow: hidden; background: rgb(255, 255, 255); z-index: 999;}
 .heading-line::before{content: ""; background: rgb(0, 0, 0); width: 100%; height: 2px; left: 0px; top: 45%; position: absolute;}
 .map-footer{max-width: 80%; width: 80%; margin: auto; padding: 30px 0px 0px;}
 @media screen and (max-width: 980px){
-.jl_header_style_centered #logo{max-width: 165px; min-height: auto; height: auto;}
-div#sticky-header{padding-top: 0px !important;}
+.s-header-style-centered #logo{max-width: 165px; min-height: auto; height: auto;}
+div#hdr-main{padding-top: 0px !important;}
 }
-#sticky-header .container{margin: auto !important;}
-#top-menu ul.sub-menu a{padding: 0px 20px;}
-#top-menu ul.sub-menu li{padding-bottom: 0px;}
-ul.sub-menu{margin-top: 25px;}
-.jl_pb_section_0{padding-top: 40px; padding-bottom: 0px;}
-.jl_pb_row_3{max-width: 80% !important; width: 80%;}
-.jl_pb_row_3.jl_pb_row{padding: 50px 0px 27px;}
-.jl_pb_row_2.jl_pb_row{padding: 0px 0px 24.517px;}
-.jl_pb_section_3.jl_pb_section{background-color: rgb(255, 255, 255) !important;}
-.jl_pb_section_3{padding: 54px 0px 20px;}
-.jl_pb_section_9{padding: 0px 0px 54px; margin-top: -2px;}
-.jl_pb_row_6.jl_pb_row{padding: 54px 0px 27px;}
-.jl_pb_section_9.jl_pb_section{background-color: rgb(230, 171, 109) !important;}
-.jl_pb_section_7{padding: 0px;}
-.jl_pb_text_0 h2{font-size: 39px; text-align: center;}
-.jl_pb_section_1 > .jl_pb_row{max-width: 80% !important; width: 80%;}
-.jl_pb_section .jl_pb_post_title_0.jl_pb_post_title{padding-top: 100px !important; padding-bottom: 100px !important;}
-.jl_pb_post_title_0{background-blend-mode: overlay; background-image: url("/joe-staging/img/banner.jpg"); background-color: rgba(0, 0, 0, 0.22);}
-.jl_pb_post_title_0 .jl_pb_title_container h1.entry-title{font-size: 45px; line-height: 1.2em; text-align: center;}
-body #page-container .jl_pb_button_0:hover::before{right: auto; margin-left: -1.3em;}
-body #page-container .jl_pb_button_0::before{content: "\a0"; width: 1em; min-height: 1em; background-color: currentcolor; -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1024 1024'%3E%3Cpath d='M423 258Q418 205 393 166Q367 127 338.0 100.5Q309 74 284 60Q260 47 258 46Q253 44 248.5 43.0Q244 42 239 43Q112 64 78.0 117.5Q44 171 43 174Q42 178 42.5 182.5Q43 187 44 191Q120 426 228 572Q337 718 447.5 802.0Q558 886 655 922Q752 958 804 972Q812 974 818.5 976.0Q825 978 830 980Q832 981 834.5 981.0Q837 981 840 981Q843 981 846.5 980.5Q850 980 853 978Q856 977 909.5 934.0Q963 891 981 776Q982 771 981.0 766.0Q980 761 978 757Q976 754 932.0 699.0Q888 644 779 618Q772 616 764.5 618.0Q757 620 751 625Q717 654 676.0 680.0Q635 706 615 710Q547 676 494 631Q441 586 404.0 542.5Q367 499 348 464Q328 429 327 417Q325 403 352.0 362.5Q379 322 415 283Q419 278 421.5 271.5Q424 265 423 258Z'/%3E%3C/svg%3E") center / 1em 1em no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1024 1024'%3E%3Cpath d='M423 258Q418 205 393 166Q367 127 338.0 100.5Q309 74 284 60Q260 47 258 46Q253 44 248.5 43.0Q244 42 239 43Q112 64 78.0 117.5Q44 171 43 174Q42 178 42.5 182.5Q43 187 44 191Q120 426 228 572Q337 718 447.5 802.0Q558 886 655 922Q752 958 804 972Q812 974 818.5 976.0Q825 978 830 980Q832 981 834.5 981.0Q837 981 840 981Q843 981 846.5 980.5Q850 980 853 978Q856 977 909.5 934.0Q963 891 981 776Q982 771 981.0 766.0Q980 761 978 757Q976 754 932.0 699.0Q888 644 779 618Q772 616 764.5 618.0Q757 620 751 625Q717 654 676.0 680.0Q635 706 615 710Q547 676 494 631Q441 586 404.0 542.5Q367 499 348 464Q328 429 327 417Q325 403 352.0 362.5Q379 322 415 283Q419 278 421.5 271.5Q424 265 423 258Z'/%3E%3C/svg%3E") center / 1em 1em no-repeat; line-height: 1.7em; opacity: 1; margin-left: -1.3em; right: auto; display: inline-block; font-size: 1em !important;}
-body #page-container .jl_pb_button_0::after{display: none;}
-body #page-container .jl_pb_button_0:hover{color: rgb(255, 255, 255) !important; background: rgb(51, 52, 54) !important; border-color: rgb(51, 52, 54) !important;}
-body #page-container .jl_pb_button_0{border-radius: 5px; padding-left: 2em; padding-right: 0.7em;}
-.jl_pb_button_0_wrapper{margin-bottom: 10px !important;}
-.jl_pb_row_0.jl_pb_row{padding: 0px 0px 27px; margin-left: auto !important; margin-right: auto !important;}
+#hdr-main .wrap{margin: auto !important;}
+#nav-list ul.sub a{padding: 0px 20px;}
+#nav-list ul.sub li{padding-bottom: 0px;}
+ul.sub{margin-top: 25px;}
+.b-section-0{padding-top: 40px; padding-bottom: 0px;}
+.b-row-3{max-width: 80% !important; width: 80%;}
+.b-row-3.b-row{padding: 50px 0px 27px;}
+.b-row-2.b-row{padding: 0px 0px 24.517px;}
+.b-section-3.b-section{background-color: rgb(255, 255, 255) !important;}
+.b-section-3{padding: 54px 0px 20px;}
+.b-section-9{padding: 0px 0px 54px; margin-top: -2px;}
+.b-row-6.b-row{padding: 54px 0px 27px;}
+.b-section-9.b-section{background-color: rgb(230, 171, 109) !important;}
+.b-section-7{padding: 0px;}
+.b-text-0 h2{font-size: 39px; text-align: center;}
+.b-section-1 > .b-row{max-width: 80% !important; width: 80%;}
+.b-section .b-post-title-0.b-post-title{padding-top: 100px !important; padding-bottom: 100px !important;}
+.b-post-title-0{background-blend-mode: overlay; background-image: url("/joe-staging/img/banner.jpg"); background-color: rgba(0, 0, 0, 0.22);}
+.b-post-title-0 .b-title-container h1.entry-title{font-size: 45px; line-height: 1.2em; text-align: center;}
+body #page .b-button-0:hover::before{right: auto; margin-left: -1.3em;}
+body #page .b-button-0::before{content: "\a0"; width: 1em; min-height: 1em; background-color: currentcolor; -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1024 1024'%3E%3Cpath d='M423 258Q418 205 393 166Q367 127 338.0 100.5Q309 74 284 60Q260 47 258 46Q253 44 248.5 43.0Q244 42 239 43Q112 64 78.0 117.5Q44 171 43 174Q42 178 42.5 182.5Q43 187 44 191Q120 426 228 572Q337 718 447.5 802.0Q558 886 655 922Q752 958 804 972Q812 974 818.5 976.0Q825 978 830 980Q832 981 834.5 981.0Q837 981 840 981Q843 981 846.5 980.5Q850 980 853 978Q856 977 909.5 934.0Q963 891 981 776Q982 771 981.0 766.0Q980 761 978 757Q976 754 932.0 699.0Q888 644 779 618Q772 616 764.5 618.0Q757 620 751 625Q717 654 676.0 680.0Q635 706 615 710Q547 676 494 631Q441 586 404.0 542.5Q367 499 348 464Q328 429 327 417Q325 403 352.0 362.5Q379 322 415 283Q419 278 421.5 271.5Q424 265 423 258Z'/%3E%3C/svg%3E") center / 1em 1em no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1024 1024'%3E%3Cpath d='M423 258Q418 205 393 166Q367 127 338.0 100.5Q309 74 284 60Q260 47 258 46Q253 44 248.5 43.0Q244 42 239 43Q112 64 78.0 117.5Q44 171 43 174Q42 178 42.5 182.5Q43 187 44 191Q120 426 228 572Q337 718 447.5 802.0Q558 886 655 922Q752 958 804 972Q812 974 818.5 976.0Q825 978 830 980Q832 981 834.5 981.0Q837 981 840 981Q843 981 846.5 980.5Q850 980 853 978Q856 977 909.5 934.0Q963 891 981 776Q982 771 981.0 766.0Q980 761 978 757Q976 754 932.0 699.0Q888 644 779 618Q772 616 764.5 618.0Q757 620 751 625Q717 654 676.0 680.0Q635 706 615 710Q547 676 494 631Q441 586 404.0 542.5Q367 499 348 464Q328 429 327 417Q325 403 352.0 362.5Q379 322 415 283Q419 278 421.5 271.5Q424 265 423 258Z'/%3E%3C/svg%3E") center / 1em 1em no-repeat; line-height: 1.7em; opacity: 1; margin-left: -1.3em; right: auto; display: inline-block; font-size: 1em !important;}
+body #page .b-button-0::after{display: none;}
+body #page .b-button-0:hover{color: rgb(255, 255, 255) !important; background: rgb(51, 52, 54) !important; border-color: rgb(51, 52, 54) !important;}
+body #page .b-button-0{border-radius: 5px; padding-left: 2em; padding-right: 0.7em;}
+.b-button-0-wrapper{margin-bottom: 10px !important;}
+.b-row-0.b-row{padding: 0px 0px 27px; margin-left: auto !important; margin-right: auto !important;}
 @media only screen and (max-width: 980px){
-.jl_pb_post_title_0 .jl_pb_title_container h1.entry-title{font-size: 35px;}
-.jl_pb_section_9{padding-top: 0px; padding-bottom: 0px;}
-.jl_pb_row_3.jl_pb_row{padding-top: 30px !important; padding-bottom: 20px !important;}
-.jl_pb_text_0 h2{font-size: 30px;}
-.jl_pb_section_3{padding-bottom: 20px;}
+.b-post-title-0 .b-title-container h1.entry-title{font-size: 35px;}
+.b-section-9{padding-top: 0px; padding-bottom: 0px;}
+.b-row-3.b-row{padding-top: 30px !important; padding-bottom: 20px !important;}
+.b-text-0 h2{font-size: 30px;}
+.b-section-3{padding-bottom: 20px;}
 }
 @media only screen and (min-width: 768px) and (max-width: 980px){
-.jl_pb_section_3{display: none !important;}
+.b-section-3{display: none !important;}
 }
 @media only screen and (max-width: 767px){
-.jl_pb_post_title_0 .jl_pb_title_container h1.entry-title{font-size: 25px;}
-.jl_pb_row_3.jl_pb_row{padding-top: 0px !important;}
-.jl_pb_section_3{display: none !important;}
-.jl_pb_text_0 h2{font-size: 25px;}
+.b-post-title-0 .b-title-container h1.entry-title{font-size: 25px;}
+.b-row-3.b-row{padding-top: 0px !important;}
+.b-section-3{display: none !important;}
+.b-text-0 h2{font-size: 25px;}
 }
 </style>
 
 <meta content="noindex,nofollow" name="robots"/><link href="https://joelocksmithca.com/terms-conditions/" rel="canonical"/><style>
 .stg{background:#c00;color:#fff;text-align:center;font-size:13px;padding:4px;font-family:Arial,Helvetica,sans-serif}
-.lazy-hidden{opacity:1!important}
-.jl-waypoint{opacity:1!important}
-img.lazy-hidden{opacity:1!important}
-.jl-waypoint{opacity:1!important}
+.s-show{opacity:1!important}
+.s-show{opacity:1!important}
 .joe-hours{color:#fff;text-align:center;font-size:14px;padding:10px 15px 4px;font-family:'Source Sans Pro',Arial,sans-serif}
 .joe-hours strong{color:#e6ab6d}
-@media (max-width:980px){#top-menu-nav{display:none!important}#jl_mobile_nav_menu{display:block!important}}
-.mobile_nav .mobile-menu{display:none;list-style:none;margin:0;padding:8px 0;background:#fff;position:absolute;left:0;right:0;z-index:99999;box-shadow:0 2px 5px rgba(0,0,0,.1)}
-.mobile_nav.opened .mobile-menu{display:block}
-.mobile_nav .mobile-menu li a{display:block;padding:8px 20px;color:#666;text-decoration:none;border-bottom:1px solid rgba(0,0,0,.05)}
-.mobile_nav .mobile-menu li ul{list-style:none;padding-left:15px;margin:0}
-#jl_mobile_nav_menu{position:relative}
-</style><style id="jtl-988b">.jtl-crumbs{margin:8px 0 0;font-size:14px;color:#fff}.jtl-crumbs a{color:#fff;text-decoration:underline}.jtl-qa h2{padding-top:18px}.jtl-qa h3{padding-top:14px;font-weight:700}.jtl-qa p{padding-bottom:8px}.jtl-steps{margin:0 0 14px 22px;padding:0;list-style:decimal}.jtl-steps li{margin-bottom:6px;list-style:decimal}.jtl-updated{font-size:13px;color:#666;font-style:italic;padding-top:12px}.jtl-section{background:#fff;padding:40px 0}</style>
+@media (max-width:980px){
+#nav-main{display:none!important}
+#s-mobile-nav-menu{display:block!important}
+}
+.mobile-nav .mobile-menu{display:none;list-style:none;margin:0;padding:8px 0;background:#fff;position:absolute;left:0;right:0;z-index:99999;box-shadow:0 2px 5px rgba(0,0,0,.1)}
+.mobile-nav.opened .mobile-menu{display:block}
+.mobile-nav .mobile-menu li a{display:block;padding:8px 20px;color:#666;text-decoration:none;border-bottom:1px solid rgba(0,0,0,.05)}
+.mobile-nav .mobile-menu li ul{list-style:none;padding-left:15px;margin:0}
+#s-mobile-nav-menu{position:relative}
+</style><style>
+.jtl-crumbs{margin:8px 0 0;font-size:14px;color:#fff}
+.jtl-crumbs a{color:#fff;text-decoration:underline}
+.jtl-qa h2{padding-top:18px}
+.jtl-qa h3{padding-top:14px;font-weight:700}
+.jtl-qa p{padding-bottom:8px}
+.jtl-steps{margin:0 0 14px 22px;padding:0;list-style:decimal}
+.jtl-steps li{margin-bottom:6px;list-style:decimal}
+.jtl-updated{font-size:13px;color:#666;font-style:italic;padding-top:12px}
+.jtl-section{background:#fff;padding:40px 0}
+</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","@id":"https://joelocksmithca.com/terms-conditions/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://joelocksmithca.com/"},{"@type":"ListItem","position":2,"name":"TERMS & CONDITIONS","item":"https://joelocksmithca.com/terms-conditions/"}]}]}</script>
 </head>
-<body class="page-template-default page page-id-133 jl_pb_button_helper_class jl_non_fixed_nav jl_show_nav jl_cover_background jl_secondary_nav_enabled jl_secondary_nav_only_menu jl_pb_gutter jl_pb_gutters3 jl_primary_nav_dropdown_animation_fade jl_secondary_nav_dropdown_animation_fade jl_pb_footer_columns3 jl_header_style_centered jl_pb_pagebuilder_layout jl_right_sidebar jl_theme jl-db jl_minified_js jl_minified_css"><div class="stg">Staging preview: not the live site. Forms are disabled.</div>
-<div id="page-container">
-<div id="top-header">
-<div class="container clearfix">
-<div id="jl-secondary-menu">
-<ul class="menu" id="jl-secondary-nav"><li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-230"><a href="tel:+16503091300"><strong>Joe And The Lock</strong> Call Now! <strong>Call (650) 309-1300</strong></a></li>
+<body class="is-page s-non-fixed-nav s-cover-background s-secondary-nav-only-menu b-gutters3 s-primary-nav-dropdown-animation-fade s-header-style-centered b-pagebuilder-layout s-right-sidebar"><div class="stg">Staging preview: not the live site. Forms are disabled.</div>
+<div id="page">
+<div id="topbar">
+<div class="wrap cf">
+<div id="s-secondary-menu">
+<ul id="s-secondary-nav"><li><a href="tel:+16503091300"><strong>Joe And The Lock</strong> Call Now! <strong>Call (650) 309-1300</strong></a></li>
 
 </ul>
 <ul class="top-sm-icons">
 <li><a href="http://www.facebook.com/">
-<img alt="facebook" class="" src="/joe-staging/img/fb-icon.png"/></a></li>
+<img alt="facebook" src="/joe-staging/img/fb-icon.png"/></a></li>
 <li><a href="http://www.yahoo.com/">
-<img alt="yahoo" class="" src="/joe-staging/img/yahoo-icon.png"/></a></li>
+<img alt="yahoo" src="/joe-staging/img/yahoo-icon.png"/></a></li>
 <li><a href="http://porch.com/">
-<img alt="porch" class="" src="/joe-staging/img/porch-icon.png"/></a></li>
+<img alt="porch" src="/joe-staging/img/porch-icon.png"/></a></li>
 <li><a href="http://www.yellowpages.com/">
-<img alt="Yellow Pages" class="" src="/joe-staging/img/yp-icon.png"/></a></li>
+<img alt="Yellow Pages" src="/joe-staging/img/yp-icon.png"/></a></li>
 </ul>
-</div> 
-</div> 
-</div> 
-<div class="offset" id="sticky-header">
-<div class="container clearfix jl_menu_container">
-<div class="logo_container">
+</div>
+</div>
+</div>
+<div id="hdr-main">
+<div class="wrap cf s-menu-container">
+<div class="logo-container">
 <div class="first-col">
 <a href="/joe-staging/">
-<img alt="Joe And The Lock" class="" data-height-percentage="100" id="logo" src="/joe-staging/img/joe-the-lock-logo-transparent.png"/>
+<img alt="Joe And The Lock" id="logo" src="/joe-staging/img/joe-the-lock-logo-transparent.png"/>
 </a>
 </div>
 </div>
-<nav id="top-menu-nav">
-<ul class="nav" id="top-menu"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-58" id="menu-item-58"><a href="/joe-staging/">Home</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-950" id="menu-item-950"><a href="/joe-staging/about/">About Us</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-59" id="menu-item-59"><a href="/joe-staging/residential-locksmith-palo-alto/">Residential Locksmith</a>
-<ul class="sub-menu">
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2117" id="menu-item-2117"><a href="/joe-staging/home-lockout/">Home Lockout</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2116" id="menu-item-2116"><a href="/joe-staging/high-security-locks-in-palo-alto/">High Security Locks in Palo Alto</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2120" id="menu-item-2120"><a href="/joe-staging/lock-installation/">Lock Installation</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2121" id="menu-item-2121"><a href="/joe-staging/lock-rekeying-palo-alto/">Lock Rekeying Palo Alto</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2115" id="menu-item-2115"><a href="/joe-staging/emergency-lock-out-service/">Emergency Lock-out Service</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2270" id="menu-item-2270"><a href="/joe-staging/mailbox-installation-and-lockout/">Mailbox Installation and Lockout</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2271" id="menu-item-2271"><a href="/joe-staging/lock-repair/">Lock Repair</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2119" id="menu-item-2119"><a href="/joe-staging/key-duplication-service/">Key Duplication Service</a></li>
+<nav id="nav-main">
+<ul class="nav" id="nav-list"><li><a href="/joe-staging/">Home</a></li>
+<li><a href="/joe-staging/about/">About Us</a></li>
+<li class="has-sub"><a href="/joe-staging/residential-locksmith-palo-alto/">Residential Locksmith</a>
+<ul class="sub">
+<li><a href="/joe-staging/home-lockout/">Home Lockout</a></li>
+<li><a href="/joe-staging/high-security-locks-in-palo-alto/">High Security Locks in Palo Alto</a></li>
+<li><a href="/joe-staging/lock-installation/">Lock Installation</a></li>
+<li><a href="/joe-staging/lock-rekeying-palo-alto/">Lock Rekeying Palo Alto</a></li>
+<li><a href="/joe-staging/emergency-lock-out-service/">Emergency Lock-out Service</a></li>
+<li><a href="/joe-staging/mailbox-installation-and-lockout/">Mailbox Installation and Lockout</a></li>
+<li><a href="/joe-staging/lock-repair/">Lock Repair</a></li>
+<li><a href="/joe-staging/key-duplication-service/">Key Duplication Service</a></li>
 </ul>
 </li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-60" id="menu-item-60"><a href="/joe-staging/commercial-locksmith-palo-alto/">Commercial Locksmith</a>
-<ul class="sub-menu">
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2101" id="menu-item-2101"><a href="/joe-staging/commercial-locks-installation/">Commercial Locks Installation</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2102" id="menu-item-2102"><a href="/joe-staging/commercial-locksmith-palo-alto/">Commercial Locksmith Services</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2104" id="menu-item-2104"><a href="/joe-staging/high-security-locks/">High Security Locks</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2103" id="menu-item-2103"><a href="/joe-staging/door-closers-in-palo-alto/">Door Closers in Palo Alto</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2106" id="menu-item-2106"><a href="/joe-staging/panic-bars-standalone-alarms/">Panic Bars &amp; Standalone Alarms</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2105" id="menu-item-2105"><a href="/joe-staging/master-key-systems/">Master Key Systems</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2113" id="menu-item-2113"><a href="/joe-staging/safe-opening-and-repair/">Safe Opening and Repair</a></li>
+<li class="has-sub"><a href="/joe-staging/commercial-locksmith-palo-alto/">Commercial Locksmith</a>
+<ul class="sub">
+<li><a href="/joe-staging/commercial-locks-installation/">Commercial Locks Installation</a></li>
+<li><a href="/joe-staging/commercial-locksmith-palo-alto/">Commercial Locksmith Services</a></li>
+<li><a href="/joe-staging/high-security-locks/">High Security Locks</a></li>
+<li><a href="/joe-staging/door-closers-in-palo-alto/">Door Closers in Palo Alto</a></li>
+<li><a href="/joe-staging/panic-bars-standalone-alarms/">Panic Bars &amp; Standalone Alarms</a></li>
+<li><a href="/joe-staging/master-key-systems/">Master Key Systems</a></li>
+<li><a href="/joe-staging/safe-opening-and-repair/">Safe Opening and Repair</a></li>
 </ul>
 </li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-62" id="menu-item-62"><a href="/joe-staging/automotive-locksmith-palo-alto/">Automotive Locksmith</a>
-<ul class="sub-menu">
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2098" id="menu-item-2098"><a href="/joe-staging/car-lockout-service-in-palo-alto/">Car Lockout</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2099" id="menu-item-2099"><a href="/joe-staging/car-locksmith/">Car Locksmith</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2097" id="menu-item-2097"><a href="/joe-staging/car-key-replacement/">Car Key Replacement</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2096" id="menu-item-2096"><a href="/joe-staging/car-key-programming/">Car Key Programming</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2100" id="menu-item-2100"><a href="/joe-staging/duplicate-car-keys/">Duplicate Car Keys</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2095" id="menu-item-2095"><a href="/joe-staging/auto-ignition-replacement/">Auto Ignition Replacement</a></li>
+<li class="has-sub"><a href="/joe-staging/automotive-locksmith-palo-alto/">Automotive Locksmith</a>
+<ul class="sub">
+<li><a href="/joe-staging/car-lockout-service-in-palo-alto/">Car Lockout</a></li>
+<li><a href="/joe-staging/car-locksmith/">Car Locksmith</a></li>
+<li><a href="/joe-staging/car-key-replacement/">Car Key Replacement</a></li>
+<li><a href="/joe-staging/car-key-programming/">Car Key Programming</a></li>
+<li><a href="/joe-staging/duplicate-car-keys/">Duplicate Car Keys</a></li>
+<li><a href="/joe-staging/auto-ignition-replacement/">Auto Ignition Replacement</a></li>
 </ul>
 </li>
-<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-2114" id="menu-item-2114"><a>Locksmith Services</a>
-<ul class="sub-menu">
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-61" id="menu-item-61"><a href="/joe-staging/emergency-locksmith-service-palo-alto/">Emergency Locksmith Service</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2111" id="menu-item-2111"><a href="/joe-staging/locked-out-of-house/">Locked Out of House</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2110" id="menu-item-2110"><a href="/joe-staging/locked-out-of-business/">Locked Out of Business</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2109" id="menu-item-2109"><a href="/joe-staging/lock-replacement-palo-alto/">Lock Replacement Palo Alto</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2108" id="menu-item-2108"><a href="/joe-staging/lock-change/">Lock Change</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2118" id="menu-item-2118"><a href="/joe-staging/key-duplication/">Key Duplication</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2112" id="menu-item-2112"><a href="/joe-staging/locksmith-near-me/">Locksmith Near Me</a></li>
+<li class="has-sub"><a>Locksmith Services</a>
+<ul class="sub">
+<li><a href="/joe-staging/emergency-locksmith-service-palo-alto/">Emergency Locksmith Service</a></li>
+<li><a href="/joe-staging/locked-out-of-house/">Locked Out of House</a></li>
+<li><a href="/joe-staging/locked-out-of-business/">Locked Out of Business</a></li>
+<li><a href="/joe-staging/lock-replacement-palo-alto/">Lock Replacement Palo Alto</a></li>
+<li><a href="/joe-staging/lock-change/">Lock Change</a></li>
+<li><a href="/joe-staging/key-duplication/">Key Duplication</a></li>
+<li><a href="/joe-staging/locksmith-near-me/">Locksmith Near Me</a></li>
 </ul>
 </li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2195" id="menu-item-2195"><a href="/joe-staging/blog/">BLOG</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-63" id="menu-item-63"><a href="/joe-staging/contact-us/">Contact Us</a></li>
-<li class="header-num menu-item menu-item-type-custom menu-item-object-custom menu-item-1142" id="menu-item-1142"><a href="tel:+16503091300">(650) 309-1300</a></li>
+<li><a href="/joe-staging/blog/">BLOG</a></li>
+<li><a href="/joe-staging/contact-us/">Contact Us</a></li>
+<li class="header-num"><a href="tel:+16503091300">(650) 309-1300</a></li>
 </ul> </nav>
 </div>
-</div> 
-<header data-height-onload="120" id="main-header">
-<div class="container clearfix jl_menu_container">
-<div class="logo_container">
+</div>
+<header id="hdr">
+<div class="wrap cf s-menu-container">
+<div class="logo-container">
 <div class="first-col">
 <a href="/joe-staging/" title="Automotive Locksmith near me |Car Key Replacement |Palo Alto Locksmith">
-<img alt="Joe And The Lock" class="" data-height-percentage="100" id="logo" src="/joe-staging/img/joe-the-lock-logo-transparent.png"/>
+<img alt="Joe And The Lock" id="logo" src="/joe-staging/img/joe-the-lock-logo-transparent.png"/>
 </a>
 </div>
 <div class="second-col">
@@ -246,93 +257,93 @@ img.lazy-hidden{opacity:1!important}
 </div>
 </div>
 </div>
-<div data-fixed-height="40" data-height="120" id="jl-top-navigation">
-<nav id="top-menu-nav">
-<ul class="nav" id="top-menu"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-58"><a href="/joe-staging/">Home</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-950"><a href="/joe-staging/about/">About Us</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-59"><a href="/joe-staging/residential-locksmith-palo-alto/">Residential Locksmith</a>
-<ul class="sub-menu">
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2117"><a href="/joe-staging/home-lockout/">Home Lockout</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2116"><a href="/joe-staging/high-security-locks-in-palo-alto/">High Security Locks in Palo Alto</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2120"><a href="/joe-staging/lock-installation/">Lock Installation</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2121"><a href="/joe-staging/lock-rekeying-palo-alto/">Lock Rekeying Palo Alto</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2115"><a href="/joe-staging/emergency-lock-out-service/">Emergency Lock-out Service</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2270"><a href="/joe-staging/mailbox-installation-and-lockout/">Mailbox Installation and Lockout</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2271"><a href="/joe-staging/lock-repair/">Lock Repair</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2119"><a href="/joe-staging/key-duplication-service/">Key Duplication Service</a></li>
+<div id="s-top-navigation">
+<nav id="nav-main">
+<ul class="nav" id="nav-list"><li><a href="/joe-staging/">Home</a></li>
+<li><a href="/joe-staging/about/">About Us</a></li>
+<li class="has-sub"><a href="/joe-staging/residential-locksmith-palo-alto/">Residential Locksmith</a>
+<ul class="sub">
+<li><a href="/joe-staging/home-lockout/">Home Lockout</a></li>
+<li><a href="/joe-staging/high-security-locks-in-palo-alto/">High Security Locks in Palo Alto</a></li>
+<li><a href="/joe-staging/lock-installation/">Lock Installation</a></li>
+<li><a href="/joe-staging/lock-rekeying-palo-alto/">Lock Rekeying Palo Alto</a></li>
+<li><a href="/joe-staging/emergency-lock-out-service/">Emergency Lock-out Service</a></li>
+<li><a href="/joe-staging/mailbox-installation-and-lockout/">Mailbox Installation and Lockout</a></li>
+<li><a href="/joe-staging/lock-repair/">Lock Repair</a></li>
+<li><a href="/joe-staging/key-duplication-service/">Key Duplication Service</a></li>
 </ul>
 </li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-60"><a href="/joe-staging/commercial-locksmith-palo-alto/">Commercial Locksmith</a>
-<ul class="sub-menu">
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2101"><a href="/joe-staging/commercial-locks-installation/">Commercial Locks Installation</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2102"><a href="/joe-staging/commercial-locksmith-palo-alto/">Commercial Locksmith Services</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2104"><a href="/joe-staging/high-security-locks/">High Security Locks</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2103"><a href="/joe-staging/door-closers-in-palo-alto/">Door Closers in Palo Alto</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2106"><a href="/joe-staging/panic-bars-standalone-alarms/">Panic Bars &amp; Standalone Alarms</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2105"><a href="/joe-staging/master-key-systems/">Master Key Systems</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2113"><a href="/joe-staging/safe-opening-and-repair/">Safe Opening and Repair</a></li>
+<li class="has-sub"><a href="/joe-staging/commercial-locksmith-palo-alto/">Commercial Locksmith</a>
+<ul class="sub">
+<li><a href="/joe-staging/commercial-locks-installation/">Commercial Locks Installation</a></li>
+<li><a href="/joe-staging/commercial-locksmith-palo-alto/">Commercial Locksmith Services</a></li>
+<li><a href="/joe-staging/high-security-locks/">High Security Locks</a></li>
+<li><a href="/joe-staging/door-closers-in-palo-alto/">Door Closers in Palo Alto</a></li>
+<li><a href="/joe-staging/panic-bars-standalone-alarms/">Panic Bars &amp; Standalone Alarms</a></li>
+<li><a href="/joe-staging/master-key-systems/">Master Key Systems</a></li>
+<li><a href="/joe-staging/safe-opening-and-repair/">Safe Opening and Repair</a></li>
 </ul>
 </li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-62"><a href="/joe-staging/automotive-locksmith-palo-alto/">Automotive Locksmith</a>
-<ul class="sub-menu">
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2098"><a href="/joe-staging/car-lockout-service-in-palo-alto/">Car Lockout</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2099"><a href="/joe-staging/car-locksmith/">Car Locksmith</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2097"><a href="/joe-staging/car-key-replacement/">Car Key Replacement</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2096"><a href="/joe-staging/car-key-programming/">Car Key Programming</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2100"><a href="/joe-staging/duplicate-car-keys/">Duplicate Car Keys</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2095"><a href="/joe-staging/auto-ignition-replacement/">Auto Ignition Replacement</a></li>
+<li class="has-sub"><a href="/joe-staging/automotive-locksmith-palo-alto/">Automotive Locksmith</a>
+<ul class="sub">
+<li><a href="/joe-staging/car-lockout-service-in-palo-alto/">Car Lockout</a></li>
+<li><a href="/joe-staging/car-locksmith/">Car Locksmith</a></li>
+<li><a href="/joe-staging/car-key-replacement/">Car Key Replacement</a></li>
+<li><a href="/joe-staging/car-key-programming/">Car Key Programming</a></li>
+<li><a href="/joe-staging/duplicate-car-keys/">Duplicate Car Keys</a></li>
+<li><a href="/joe-staging/auto-ignition-replacement/">Auto Ignition Replacement</a></li>
 </ul>
 </li>
-<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-2114"><a>Locksmith Services</a>
-<ul class="sub-menu">
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-61"><a href="/joe-staging/emergency-locksmith-service-palo-alto/">Emergency Locksmith Service</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2111"><a href="/joe-staging/locked-out-of-house/">Locked Out of House</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2110"><a href="/joe-staging/locked-out-of-business/">Locked Out of Business</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2109"><a href="/joe-staging/lock-replacement-palo-alto/">Lock Replacement Palo Alto</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2108"><a href="/joe-staging/lock-change/">Lock Change</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2118"><a href="/joe-staging/key-duplication/">Key Duplication</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2112"><a href="/joe-staging/locksmith-near-me/">Locksmith Near Me</a></li>
+<li class="has-sub"><a>Locksmith Services</a>
+<ul class="sub">
+<li><a href="/joe-staging/emergency-locksmith-service-palo-alto/">Emergency Locksmith Service</a></li>
+<li><a href="/joe-staging/locked-out-of-house/">Locked Out of House</a></li>
+<li><a href="/joe-staging/locked-out-of-business/">Locked Out of Business</a></li>
+<li><a href="/joe-staging/lock-replacement-palo-alto/">Lock Replacement Palo Alto</a></li>
+<li><a href="/joe-staging/lock-change/">Lock Change</a></li>
+<li><a href="/joe-staging/key-duplication/">Key Duplication</a></li>
+<li><a href="/joe-staging/locksmith-near-me/">Locksmith Near Me</a></li>
 </ul>
 </li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2195"><a href="/joe-staging/blog/">BLOG</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-63"><a href="/joe-staging/contact-us/">Contact Us</a></li>
-<li class="header-num menu-item menu-item-type-custom menu-item-object-custom menu-item-1142"><a href="tel:+16503091300">(650) 309-1300</a></li>
+<li><a href="/joe-staging/blog/">BLOG</a></li>
+<li><a href="/joe-staging/contact-us/">Contact Us</a></li>
+<li class="header-num"><a href="tel:+16503091300">(650) 309-1300</a></li>
 </ul>
 </nav>
-<div id="jl_mobile_nav_menu">
-<div class="mobile_nav closed">
-<span class="select_page">Select Page</span>
+<div id="s-mobile-nav-menu">
+<div class="mobile-nav closed">
+<span class="select-page">Select Page</span>
 </div>
-</div> </div> 
-<div class="jl_search_outer">
-<div class="container jl_search_form_container">
-<form action="#" class="jl-search-form" method="get" onsubmit="return false" role="search">
-<input class="jl-search-field" name="s" placeholder="Search …" title="Search for:" type="search" value=""/> </form>
+</div> </div>
+<div class="s-search-outer">
+<div class="wrap s-search-form-container">
+<form action="#" class="s-search-form" method="get" onsubmit="return false" role="search">
+<input name="s" placeholder="Search …" title="Search for:" type="search" value=""/> </form>
 </div>
 </div>
-</header> 
-<div id="jl-main-area">
-<div id="main-content">
-<article class="post-133 page type-page status-publish hentry" id="post-133">
-<div class="entry-content">
+</header>
+<div>
+<div id="main">
+<article class="is-page">
+<div class="entry-body">
 
-<div class="jl-boc" id="jl-boc">
-<div class="jl_builder_inner_content jl_pb_gutters3">
-<div class="jl_pb_section jl_pb_section_0 jl_section_regular">
-<div class="jl_pb_row jl_pb_row_0 jl_pb_row_fullwidth">
-<div class="jl_pb_column jl_pb_column_4_4 jl_pb_column_0 jl_pb_css_mix_blend_mode_passthrough jl-last-child">
-<div class="jl_pb_module jl_pb_post_title jl_pb_post_title_0 jl_pb_bg_layout_dark jl_pb_text_align_center">
-<div class="jl_pb_title_container">
+<div>
+<div class="b-gutters3">
+<div class="b-section b-section-0">
+<div class="b-row b-row-0 b-row-fullwidth">
+<div class="b-column b-column-4-4 b-css-mix-blend-mode-passthrough s-last-child">
+<div class="b-module b-post-title b-post-title-0 b-bg-layout-dark b-text-align-center">
+<div class="b-title-container">
 <h1 class="entry-title">TERMS &amp; CONDITIONS</h1><p class="jtl-crumbs"><a href="/joe-staging/">Home</a> &rsaquo; <span aria-current="page">TERMS &amp; CONDITIONS</span></p>
 </div>
 </div>
-</div> 
-</div> 
-</div> <div class="jl_pb_section jl_pb_section_1 jl_section_regular">
-<div class="jl_pb_row jl_pb_row_1">
-<div class="jl_pb_column jl_pb_column_4_4 jl_pb_column_1 jl_pb_css_mix_blend_mode_passthrough jl-last-child">
-<div class="jl_pb_module jl_pb_text jl_pb_text_0 jl_pb_bg_layout_light jl_pb_text_align_left">
-<div class="jl_pb_text_inner">
+</div>
+</div>
+</div> <div class="b-section b-section-1">
+<div class="b-row b-row-1">
+<div class="b-column b-column-4-4 b-css-mix-blend-mode-passthrough s-last-child">
+<div class="b-module b-text b-text-0 b-bg-layout-light b-text-align-left">
+<div class="b-text-inner">
 <h2>1. Acceptance of Terms</h2>
 <p>This site, plus any services, various content, contact forms, and features offered on and in connection with this site, (collectively, the “Sites and Services”) can only be accessed and used by you under the Terms of Use described below (“Terms of Use”).</p>
 <p>PLEASE READ THESE TERMS OF USE CAREFULLY. BY ACCESSING, SUBMITTING SERVICE REQUESTS, OR USING ANY OF THE SITE, YOU AGREE TO BECOME BOUND BY THESE TERMS AND CONDITIONS. IF YOU DO NOT AGREE TO ALL THE TERMS AND CONDITIONS, THEN YOU MAY NOT ACCESS AND USE THE SITE AND SERVICES.</p>
@@ -369,47 +380,47 @@ img.lazy-hidden{opacity:1!important}
 <h2>8. Contact Us</h2>
 <p>If you have any comments or questions regarding these Terms, or wish to report any violation of these Terms of Service, please contact us at <a href="tel:+16503091300">650.309.1300</a>. We will address any issue to the best of our abilities.</p>
 </div>
-</div> 
-</div> 
-</div> 
-</div> <div class="jl_pb_section jl_pb_section_3 jl_pb_with_background jl_section_regular">
-<div class="jl_pb_row jl_pb_row_2">
-<div class="jl_pb_column jl_pb_column_4_4 jl_pb_column_2 jl_pb_css_mix_blend_mode_passthrough jl-last-child">
-<div class="jl_pb_module jl_pb_text jl_pb_text_1 heading-line jl_pb_bg_layout_light jl_pb_text_align_center">
-<div class="jl_pb_text_inner">
+</div>
+</div>
+</div>
+</div> <div class="b-section b-section-3 b-with-background">
+<div class="b-row b-row-2">
+<div class="b-column b-column-4-4 b-css-mix-blend-mode-passthrough s-last-child">
+<div class="b-module b-text b-text-1 heading-line b-bg-layout-light b-text-align-center">
+<div class="b-text-inner">
 <h2><span style="color: #333300;">LOCKSMITH YOU CAN TRUST</span></h2>
 </div>
-</div> 
-</div> 
-</div> <div class="jl_pb_row jl_pb_row_3 jl_pb_gutters3">
-<div class="jl_pb_column jl_pb_column_2_3 jl_pb_column_3 jl_pb_css_mix_blend_mode_passthrough">
-<div class="jl_pb_module jl_pb_video jl_pb_video_0">
-<div class="jl_pb_video_box">
-<iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" class="" data-lazy-type="iframe" data-src="https://www.youtube.com/embed/YmbRBwwwmYk?feature=oembed" frameborder="0" height="608" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/YmbRBwwwmYk?feature=oembed" title="Joe And The Lock - Best Locksmith Service Near Palo Alto CA" width="1080"></iframe>
 </div>
 </div>
-</div> <div class="jl_pb_column jl_pb_column_1_3 jl_pb_column_4 jl_pb_css_mix_blend_mode_passthrough jl-last-child">
-  
-</div> 
-</div>  
-</div> <div class="jl_pb_section jl_pb_section_7 jl_section_regular">
-</div> <div class="jl_pb_section jl_pb_section_9 jl_pb_with_background jl_section_regular">
-<div class="jl_pb_row jl_pb_row_6">
-<div class="jl_pb_column jl_pb_column_4_4 jl_pb_column_9 jl_pb_css_mix_blend_mode_passthrough jl-last-child">
-<div class="jl_pb_module jl_pb_text jl_pb_text_3 jl_pb_bg_layout_light jl_pb_text_align_center">
-<div class="jl_pb_text_inner">
+</div> <div class="b-row b-row-3 b-gutters3">
+<div class="b-column b-column-2-3 b-css-mix-blend-mode-passthrough">
+<div class="b-module b-video">
+<div class="b-video-box">
+<iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" frameborder="0" height="608" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/YmbRBwwwmYk?feature=oembed" title="Joe And The Lock - Best Locksmith Service Near Palo Alto CA" width="1080"></iframe>
+</div>
+</div>
+</div> <div class="b-column b-column-1-3 b-css-mix-blend-mode-passthrough s-last-child">
+
+</div>
+</div>
+</div> <div class="b-section b-section-7">
+</div> <div class="b-section b-section-9 b-with-background">
+<div class="b-row b-row-6">
+<div class="b-column b-column-4-4 b-css-mix-blend-mode-passthrough s-last-child">
+<div class="b-module b-text b-text-3 b-bg-layout-light b-text-align-center">
+<div class="b-text-inner">
 <p><strong>Need assistance?</strong> Call us today for fast and reliable <strong>locksmith services.</strong></p>
 </div>
-</div> <div class="jl_pb_button_module_wrapper jl_pb_button_0_wrapper jl_pb_button_alignment_center jl_pb_module">
-<a class="jl_pb_button jl_pb_custom_button_icon jl_pb_button_0 jl_pb_bg_layout_dark" href="tel:+16503091300">(650) 309-1300</a>
+</div> <div class="b-button-module-wrapper b-button-0-wrapper b-button-alignment-center b-module">
+<a class="b-button b-custom-button-icon b-button-0 b-bg-layout-dark" href="tel:+16503091300">(650) 309-1300</a>
 </div>
-</div> 
-</div> 
+</div>
+</div>
 </div>  </div>
-</div> </div> 
-</article> 
-</div> 
-<footer id="main-footer">
+</div> </div>
+</article>
+</div>
+<footer id="ftr">
 <div class="mobile-cta">
 <div class="m-cta-link-wrapper">
 <i class="ico ico-phone"></i>
@@ -419,22 +430,22 @@ img.lazy-hidden{opacity:1!important}
 </a>
 </div>
 </div>
-<div id="jl-footer-nav">
-<div class="container">
-<ul class="bottom-nav" id="menu-footer-menu"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-123" id="menu-item-123"><a href="/joe-staging/">Home</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-147" id="menu-item-147"><a href="/joe-staging/about/">Joe And The Lock</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-145" id="menu-item-145"><a href="/joe-staging/blog/">BLOG</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-144" id="menu-item-144"><a href="/joe-staging/privacy-policy/">PRIVACY POLICY</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-133 current_page_item menu-item-143" id="menu-item-143"><a aria-current="page" href="/joe-staging/terms-conditions/">TERMS &amp; CONDITIONS</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-141" id="menu-item-141"><a href="/joe-staging/sitemap/">SITEMAP</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-795" id="menu-item-795"><a href="/joe-staging/disclaimer/">DISCLAIMER</a></li>
+<div id="s-footer-nav">
+<div class="wrap">
+<ul class="bottom-nav" id="ftr-menu"><li id="mi-123"><a href="/joe-staging/">Home</a></li>
+<li id="mi-147"><a href="/joe-staging/about/">Joe And The Lock</a></li>
+<li id="mi-145"><a href="/joe-staging/blog/">BLOG</a></li>
+<li id="mi-144"><a href="/joe-staging/privacy-policy/">PRIVACY POLICY</a></li>
+<li class="is-cur is-cur-page" id="mi-143"><a aria-current="page" href="/joe-staging/terms-conditions/">TERMS &amp; CONDITIONS</a></li>
+<li><a href="/joe-staging/sitemap/">SITEMAP</a></li>
+<li><a href="/joe-staging/disclaimer/">DISCLAIMER</a></li>
 </ul> </div>
 <div class="map-footer">
-<iframe allowfullscreen="" class="" frameborder="0" height="450" loading="lazy" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d811969.7165550367!2d-122.5071590206847!3d37.34826821735787!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x808fbb58a16a8771%3A0x5642ce7080531c65!2sJoe+%26+The+Lock!5e0!3m2!1sen!2s!4v1555400118172!5m2!1sen!2s" style="border:0" width="100%"></iframe>
+<iframe allowfullscreen="" frameborder="0" height="450" loading="lazy" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d811969.7165550367!2d-122.5071590206847!3d37.34826821735787!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x808fbb58a16a8771%3A0x5642ce7080531c65!2sJoe+%26+The+Lock!5e0!3m2!1sen!2s!4v1555400118172!5m2!1sen!2s" style="border:0" width="100%"></iframe>
 </div>
-</div> 
-<div id="footer-bottom">
-<div class="container clearfix">
+</div>
+<div id="ftr-bottom">
+<div class="wrap cf">
 
 <div class="ftr-social-links">
 <ul class="sm-icons">
@@ -445,27 +456,21 @@ img.lazy-hidden{opacity:1!important}
 
 </ul>
 <p class="symbols-logo">
-<img class="" src="/joe-staging/img/footer-symbols.jpg"/>
+<img src="/joe-staging/img/footer-symbols.jpg"/>
 </p>
 <div class="social-share">
  </div>
 </div>
-<div id="footer-info"><p>© 2018 <a href="/joe-staging/" title="Locksmith Services, Mobile, Auto Locksmith Palo Alto">joelocksmithca</a>. All Rights Reserved. Website Design by U.B.S</p>
+<div id="ftr-info"><p>© 2018 <a href="/joe-staging/" title="Locksmith Services, Mobile, Auto Locksmith Palo Alto">joelocksmithca</a>. All Rights Reserved. Website Design by U.B.S</p>
 
 Marketing, SEO &amp; Website By: www.ubsagency.com
 
 </div>
-</div> 
+</div>
 <div class="joe-hours"><strong>Hours:</strong> Sunday 8 AM–10 PM · Monday Open 24 hours · Tuesday Open 24 hours · Wednesday Open 24 hours · Thursday Open 24 hours · Friday 7 AM–4 PM · Saturday Closed</div></div>
-</footer> 
-</div> 
-</div> 
+</footer>
+</div>
+</div>
 
-<script>
-(function(){
- var m=document.querySelector('.mobile_nav');
- if(m){var bar=m.querySelector('.mobile_bar')||m; bar.addEventListener('click',function(e){ if(e.target.closest('.mobile-menu'))return; m.classList.toggle('opened'); m.classList.toggle('closed');});}
- document.querySelectorAll('form').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();});});
-})();
-</script></body>
+<script src="/joe-staging/js/site.js" defer></script></body>
 </html>
